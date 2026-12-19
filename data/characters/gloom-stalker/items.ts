@@ -174,8 +174,27 @@ export const items: Item[] = [
       'As a bonus action, you can make the armor look like a normal set of clothing or some other kind of armor. You decide what it looks like, but its bulk and weight don’t change. The illusion lasts until you use this property again or take the armor off.'
     ],
     forCharacter:
-      'The armor he already wears, at AC 17, with no attunement. The glamour is a smuggler’s armor: into a town where the watch knows the face as a plain traveler, with Disguise Self for the face itself.',
+      'The armor he already wears, one better: AC 17, and 18 once Skulker takes DEX to 20 at level 8. No attunement. The glamour is a smuggler’s armor: into a town where the watch knows the face as a plain traveler, with Disguise Self for the face itself.',
     glyph: '◈'
+  },
+  {
+    slug: 'mithral-half-plate',
+    name: 'Mithral Half Plate',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Armor (half plate)',
+    slot: 'armor',
+    role: 'AC 17 without the Stealth penalty',
+    effect: 'Half plate with no disadvantage on Stealth checks and no Strength requirement',
+    rules: [
+      'Mithral is a light, flexible metal, and mithral armor can be worn under normal clothes.',
+      'If the armor normally gives disadvantage on Dexterity (Stealth) checks, the mithral version doesn’t, and it has no Strength requirement either.',
+      'It can be any medium or heavy armor except hide; for him, half plate.'
+    ],
+    forCharacter:
+      'Rangers wear medium armor, and half plate is the best of it: 15 + DEX (at most +2), AC 17, one more than now, but normally with disadvantage on Stealth. Mithral takes that away. The same AC as Glamoured Studded Leather at uncommon instead of rare, no attunement, and it hides under ordinary clothes. It pays until level 8: once Skulker takes DEX to 20, studded leather is AC 17 by itself, while medium armor still stops at +2.',
+    glyph: '◇'
   },
   {
     slug: 'quiver-of-ehlonna',
@@ -210,6 +229,21 @@ export const items: Item[] = [
     ],
     forCharacter: 'Perception is already +7 with Expertise; advantage would add 5 to the passive, 22. Spotting the ambush is the other half of springing one. In a dark dungeon the distance part rarely matters. No attunement in the 2024 version.',
     glyph: '◉'
+  },
+  {
+    slug: 'gloves-of-thievery',
+    name: 'Gloves of Thievery',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Wondrous item (gloves)',
+    slot: 'worn',
+    role: 'Light fingers nobody sees',
+    effect: '+5 to Dexterity (Sleight of Hand) checks, and nobody can perceive the gloves while he wears them',
+    rules: ['The gloves are imperceptible while worn.', 'While wearing them, you have a +5 bonus to Dexterity (Sleight of Hand) checks.'],
+    forCharacter:
+      'Sleight of Hand goes from +6 to +11: a key lifted from a guard’s belt, a gem palmed off an altar, contraband slipped past a search. The 2024 gloves no longer help with locks, which are a thieves’ tools check (+6); the 2014 version did. A smuggler’s item more than a fighter’s, with no attunement.',
+    glyph: '☌'
   },
   {
     slug: 'vicious-longbow',
@@ -285,7 +319,7 @@ export const items: Item[] = [
       'While your sworn enemy lives, you have disadvantage on attack rolls with every other weapon.'
     ],
     forCharacter:
-      'A bow made for him: elven, whispering in his first language, built to kill one thing. Against the sworn enemy every arrow has advantage and deals 1d8 + 3d6 + 6, about 21, before Hunter’s Mark or Dreadful Strike. One enemy a day at most, so it is for the boss, or for whatever hunted the crew in the tunnels. The disadvantage only matters when the blades come out. Very rare: a goal for the higher levels.',
+      'A bow made for him: elven, whispering in his first language, built to kill one thing. Against the sworn enemy every arrow has advantage and deals 1d8 + 3d6 + 6, about 21, before Hunter’s Mark or Dreadful Strike. One enemy a day at most, so it is for the boss, or for whatever hunted the crew in the tunnels. Sharpshooter, planned for level 4, already ignores cover and long range; the advantage and the 3d6 are what the bow adds. The disadvantage only matters when the blades come out. Very rare: a goal for the higher levels.',
     glyph: '✧'
   },
   {
@@ -306,6 +340,101 @@ export const items: Item[] = [
     forCharacter:
       'Ten +1 arrows are ten shots at +9 for 1d8 + 7, kept in their own quiver for the fight that needs them. Weaker than a magic bow, since each one is spent on a hit, but no attunement, and they turn up in lots.',
     glyph: '➹'
+  },
+  {
+    slug: 'arrow-of-slaying',
+    name: 'Arrow of Slaying',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Very Rare',
+    type: 'Ammunition (arrow)',
+    slot: 'carried',
+    role: 'One arrow made for one kind of creature',
+    effect: 'Against its creature type: a DC 17 Constitution save, or 6d10 extra force damage (half on a success)',
+    rules: [
+      'The 2024 book calls it Ammunition of Slaying; this one is an arrow. Each is made for one creature type, which the DM chooses or rolls: aberrations, dragons, fiends, undead and the rest.',
+      'When a creature of that type takes damage from it, the creature makes a DC 17 Constitution saving throw, taking an extra 6d10 force damage on a failure, or half as much on a success.',
+      'Once it has dealt the extra damage, it is no longer magical.'
+    ],
+    forCharacter:
+      'About 33 more damage on one arrow, 16 on a save, on top of the hit: the shot that ends a dragon or a beholder. The DM picks the type, so it is loot rather than something to buy, kept for the creature it was made for. An arrow made for whatever hunted his crew in the dark would be a story of its own. No attunement.',
+    glyph: '➵'
+  },
+  {
+    slug: 'bag-of-holding',
+    name: 'Bag of Holding',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Wondrous item',
+    slot: 'carried',
+    role: 'A smuggler’s hold: 500 lb in a 5-lb bag',
+    effect: 'Holds up to 500 lb, not more than 64 cubic feet, and always weighs 5 lb',
+    rules: [
+      'Its inside is far larger than its outside, about 2 ft square and 4 ft deep. It holds up to 500 lb, not more than 64 cubic feet, and weighs 5 lb whatever is in it.',
+      'Taking an item out of the bag takes a Utilize action.',
+      'Overloaded, pierced or torn, it is destroyed, and what was in it is scattered in the Astral Plane. Turned inside out, it spills its contents unharmed and has to be put right before it works again.',
+      'Putting it into a Portable Hole, a Handy Haversack or a similar extradimensional space destroys both and opens a gate to the Astral Plane.'
+    ],
+    forCharacter:
+      'What every smuggler wants: a cart’s worth of cargo in one bag on his hip. In a dungeon it carries the treasure out, along with the spare arrows, rope and rations. Getting something out is a Utilize action, so potions stay on the belt. If he also has the Quiver of Ehlonna, keep the two apart: the quiver is extradimensional too. No attunement.',
+    glyph: '▣'
+  },
+  {
+    slug: 'dust-of-disappearance',
+    name: 'Dust of Disappearance',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Wondrous item (dust)',
+    slot: 'carried',
+    role: 'The whole party invisible, once',
+    effect: 'He and everything within 10 ft turn Invisible for 2d4 minutes; one use',
+    rules: [
+      'There is enough for one use. As a Utilize action, you throw it into the air: you and each creature and object in a 10-ft emanation around you have the Invisible condition for 2d4 minutes, the same for all of them.',
+      'For each creature, the invisibility ends right after it makes an attack roll, deals damage or casts a spell.'
+    ],
+    forCharacter:
+      'The party’s ambush, or the party’s escape. Everyone close to him goes Invisible: past the guard post unseen, or into position with advantage on initiative and on each first attack. Pass without Trace from level 5 only helps their Stealth checks; the dust makes them unseen outright, in light as well as dark. No attunement.',
+    glyph: '⁘'
+  },
+  {
+    slug: 'immovable-rod',
+    name: 'Immovable Rod',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Rod',
+    slot: 'carried',
+    role: 'A fixed point anywhere, holding 8,000 lb',
+    effect: 'Press the button and it stays where it is, even in midair, holding up to 8,000 lb',
+    rules: [
+      'A Utilize action presses the button on one end, and the rod is fixed in place, even if that defies gravity. Pressing the button again (a Utilize action) frees it.',
+      'It holds up to 8,000 lb. More than that and it switches off and falls.',
+      'A creature can take a Utilize action to make a DC 30 Strength (Athletics) check and move the fixed rod up to 10 ft.'
+    ],
+    forCharacter:
+      'The classic dungeon tool: a bar across a door nothing gets through, a portcullis held up, an anchor for the climbing rope over a shaft, a step in midair. In a dungeon crawl it comes up more than most magic. No attunement.',
+    glyph: '⟂'
+  },
+  {
+    slug: 'sending-stones',
+    name: 'Sending Stones',
+    group: 'wishlist',
+    source: 'XDMG',
+    rarity: 'Uncommon',
+    type: 'Wondrous item (pair)',
+    slot: 'carried',
+    role: 'A word back to the party from wherever he is scouting',
+    effect: 'A pair: whoever holds one can cast Sending to whoever holds the other, once a day',
+    rules: [
+      'They come as a pair carved to match. While touching one, you can cast Sending from it, with the bearer of the other stone as the target. If nobody carries the other stone, you know it as soon as you try, and no spell is cast.',
+      'Once Sending is cast with either stone, neither works again until the next dawn.',
+      'If one stone is destroyed, the other stops being magical.'
+    ],
+    forCharacter:
+      'He scouts ahead in the dark alone; the stones let him say what he found, or call for help, without walking back, and the other end can answer. One message a day for the pair. No attunement.',
+    glyph: '◎'
   }
 ]
 

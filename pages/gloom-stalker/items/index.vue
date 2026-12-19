@@ -114,7 +114,7 @@ const jump = [
 
     <section v-if="wishlist.length" class="mt-12">
       <SectionHeading id="wishlist" title="Suggested Items" />
-      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Magic items that would suit him, to find, buy or be given as the campaign goes on: stealth for the dim light Umbral Sight doesn’t cover, and harder-hitting bows and arrows. Grouped by where they’re worn; none of these are on the sheet.</p>
+      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Magic items that would suit him, to find, buy or be given as the campaign goes on: stealth for the dim light Umbral Sight doesn’t cover, harder-hitting bows and arrows, and the tools a dungeon or a smuggler needs. Most need no attunement. Grouped by where they’re worn; none of these are on the sheet.</p>
       <div class="panel overflow-hidden">
         <ItemTableHead />
         <div v-for="(g, gn) in wishlist" :key="g.slot" :class="gn ? 'border-t border-obsidian-600/70' : ''">
