@@ -87,7 +87,8 @@ export const items: Item[] = [
     glyph: '⚗'
   },
   // Suggestions: magic items that would suit him later, found, bought or given.
-  // Rules text from the 2024 DMG (the free rules' magic items, Nature's Mantle aside).
+  // Rules text from the 2024 DMG (the free rules' magic items, Nature's Mantle
+  // aside); the Repeating Longbow is from Eberron: Forge of the Artificer.
   {
     slug: 'natures-mantle',
     name: 'Nature’s Mantle',
@@ -245,6 +246,26 @@ export const items: Item[] = [
     forCharacter:
       'A +1 longbow hits at +9 for 1d8 + 7, a +2 at +10 for 1d8 + 8, a +3 at +11 for 1d8 + 9, with the bracers on top. Less damage than the vicious bow, but the attack bonus counts against armored targets. The campaign’s no +1 weapons rule was about the starting item.',
     glyph: '⊕'
+  },
+  {
+    slug: 'repeating-longbow',
+    name: 'Repeating Longbow',
+    group: 'wishlist',
+    source: 'EFA',
+    rarity: 'Uncommon',
+    type: 'Weapon (longbow)',
+    slot: 'held',
+    attunement: 'Required',
+    role: 'A +1 bow that never runs out of arrows',
+    effect: '+1 to attack and damage rolls on ranged attacks, and it makes its own arrow when he has none',
+    rules: [
+      'You have a +1 bonus to attack and damage rolls made with this magic weapon when you use it for a ranged attack. It ignores the Loading property, which a longbow doesn’t have anyway.',
+      'If you have no ammunition for it, it creates one piece of magic ammunition each time you make a ranged attack roll with it. That ammunition vanishes right after it hits or misses.'
+    ],
+    forCharacter:
+      'The same +9 to hit and 1d8 + 7 as a +1 longbow, at the same rarity, for an attunement slot (two of three with the bracers). What it adds is that he never runs out: when the quivers are empty deep in a dungeon it makes its own arrows, and they vanish after the shot, so there is nothing to gather up either.',
+    caveat: 'From Eberron: Forge of the Artificer, not the core books: the campaign takes other books only with the DM’s approval.',
+    glyph: '↻'
   },
   {
     slug: 'oathbow',

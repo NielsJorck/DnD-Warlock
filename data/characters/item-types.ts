@@ -92,6 +92,7 @@ export const sourceNames: Record<string, string> = {
   XGE: 'Xanathar’s Guide to Everything',
   TCE: 'Tasha’s Cauldron of Everything',
   ERLW: 'Eberron: Rising from the Last War',
+  EFA: 'Eberron: Forge of the Artificer',
   IDRotF: 'Icewind Dale: Rime of the Frostmaiden',
   WDMM: 'Waterdeep: Dungeon of the Mad Mage',
   SCC: 'Strixhaven: A Curriculum of Chaos',
