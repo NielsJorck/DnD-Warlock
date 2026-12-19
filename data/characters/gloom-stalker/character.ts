@@ -1,6 +1,6 @@
-// Nolan Turn: a Gloom Stalker concept for the Sword Mountains campaign,
-// built at level 3 on the 2024 rules (the campaign's start). Nothing here is
-// played yet, and the one uncommon item is pitched to the DM (items.ts). The
+// Nolan Turn: a Gloom Stalker in the Sword Mountains campaign, built at
+// level 3 on the 2024 rules (the campaign's start) and in play. The DM approved
+// him and his one uncommon item, the Bracers of Archery (items.ts). The
 // numbers the pages show are worked out from these values in `stats` at the
 // bottom; spells are in spells.ts and the level plan in levels.ts.
 
@@ -42,7 +42,7 @@ export const character = {
   slots: [3], // 1st level only, until level 5
   attunementMax: rulesets[ruleset].attunementLimit,
 
-  // The Bracers of Archery, as pitched: +2 damage on ranged attacks with a longbow or shortbow
+  // The Bracers of Archery, approved by the DM: +2 damage on ranged attacks with a longbow or shortbow
   itemBonuses: {
     bowDamage: 2,
     bowSource: 'Bracers'

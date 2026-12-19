@@ -97,7 +97,7 @@ const triggers = computed<Trigger[]>(() => [
             <NuxtLink to="/gloom-stalker/items/bracers-of-archery" class="font-medium text-parchment hover:text-gold-light">Bracers of Archery</NuxtLink>
             <span class="ml-1.5 text-[10px] uppercase tracking-wider text-faint">Always</span>
           </div>
-          <div class="truncate text-[11px] text-faint">+2 damage on every bow hit, already in the longbow’s numbers · pending the DM</div>
+          <div class="truncate text-[11px] text-faint">+2 damage on every bow hit, already in the longbow’s numbers</div>
         </div>
         <span class="chip py-0 text-[10px] text-jade">Attuned</span>
       </li>

@@ -60,7 +60,6 @@ const sections = [
             </h1>
             <p class="mt-2 font-serif text-lg italic text-dim sm:text-xl">{{ character.epithet }}</p>
             <div class="mt-3 flex flex-wrap gap-1.5 [&>.chip]:whitespace-normal">
-              <span class="chip border-sapphire/50 text-sapphire">Concept</span>
               <span class="chip">{{ character.background }} · {{ character.backgroundDetail }}</span>
               <NuxtLink :to="rulesPath(character.ruleset)" class="chip transition hover:border-gold/50 hover:text-gold-light">{{ rulesets[character.ruleset].name }} rules</NuxtLink>
             </div>
@@ -79,7 +78,7 @@ const sections = [
             </div>
           </dl>
           <AbilityGrid :stats="stats.abilities" highlight="dex" />
-          <p class="text-[10.5px] text-faint">Big numbers are ability checks; gold saves are proficient. Wisdom casts his spells, the Wood Elf’s too. Bow damage includes the Bracers of Archery’s +2, pending the DM.</p>
+          <p class="text-[10.5px] text-faint">Big numbers are ability checks; gold saves are proficient. Wisdom casts his spells, the Wood Elf’s too. Bow damage includes the Bracers of Archery’s +2.</p>
         </div>
       </div>
     </section>
@@ -215,7 +214,6 @@ const sections = [
               <NuxtLink :to="`/gloom-stalker/items/${i.slug}`" class="flex items-center gap-2.5 py-0.5 text-parchment transition hover:text-gold-light">
                 <span class="h-1.5 w-1.5 shrink-0 rotate-45 bg-gold/70" />
                 <span class="truncate">{{ i.name }}</span>
-                <span class="text-[10.5px] text-topaz">pending the DM</span>
               </NuxtLink>
             </li>
             <li v-for="n in freeSlots" :key="`free-${n}`" class="flex items-center gap-2.5 py-0.5 text-faint">

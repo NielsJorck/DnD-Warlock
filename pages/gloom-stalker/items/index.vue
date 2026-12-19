@@ -18,7 +18,7 @@ const jump = [
   { id: 'kit', label: 'Starting kit', count: items.filter(i => i.group === 'owned').length },
   { id: 'gold', label: 'Gold', count: gold.purchases.length },
   { id: 'gear', label: 'Mundane gear', count: mundaneGear.length },
-  { id: 'wishlist', label: 'Instead of the bracers', count: items.filter(i => i.group === 'wishlist').length }
+  { id: 'wishlist', label: 'Wishlist', count: items.filter(i => i.group === 'wishlist').length }
 ].filter(j => j.count)
 </script>
 
@@ -48,7 +48,7 @@ const jump = [
     <section v-if="owned.length" class="mt-10">
       <SectionHeading id="kit" title="Starting Kit" />
       <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">
-        The campaign’s start: the normal Ranger and Criminal equipment, 200 gp, a Potion of Healing, and one uncommon magic item the DM approves (no +1 weapons or armor). The Bracers of Archery are the pitch, and the sheet counts them.
+        The campaign’s start: the normal Ranger and Criminal equipment, 200 gp, a Potion of Healing, and one uncommon magic item the DM approves (no +1 weapons or armor). The DM approved the Bracers of Archery, and the sheet counts them.
       </p>
       <div class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_280px] 2xl:grid-cols-[minmax(0,1fr)_320px]">
         <div class="panel h-fit overflow-hidden">
@@ -113,8 +113,8 @@ const jump = [
     </section>
 
     <section v-if="wishlist.length" class="mt-12">
-      <SectionHeading id="wishlist" title="Instead of the Bracers" />
-      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Other uncommon items, if the DM says no to the bracers. Only one starts with them; none of these are on the sheet.</p>
+      <SectionHeading id="wishlist" title="Wishlist" />
+      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Uncommon items worth finding or buying later, next to the bracers. None of these are on the sheet.</p>
       <div class="panel overflow-hidden">
         <ItemTableHead />
         <div v-for="(g, gn) in wishlist" :key="g.slot" :class="gn ? 'border-t border-obsidian-600/70' : ''">

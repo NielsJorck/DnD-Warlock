@@ -2,7 +2,7 @@
 
 An interactive character site for D&D 5e. Each character has their own pages under `/<slug>`, and the rules are shared. The group keeps two separate rulesets, one for the 2014 books (plus Tasha’s) and one for the 2024 books, and each character plays by one of them. The first character is **Lucan Beryll**, a level 10 Half-Elf Dao Genie Warlock (Pact of the Tome) on the 2014 rules, at `/lucan`. The second, at `/tempest`, is a concept: **The Storm-Hammer** (a working title until he has a name), a level 10 Hill Dwarf Tempest Cleric of Kord on the 2014 rules and a possible replacement for Lucan.
 
-The 2024 ruleset is a new campaign, the Sword Mountains expedition: level 3, mostly dungeon crawling. Three concepts for it: **The Whisper-Knife**, a Wood Elf Soulknife Rogue at `/soulknife`; **Nolan Turn**, a Wood Elf Gloom Stalker Ranger with the Criminal background at `/gloom-stalker`; and **The Undertow**, a Bugbear Warrior of the Elements Monk at `/elemental-monk`, whose species comes from Monsters of the Multiverse and needs the DM’s yes. The Whisper-Knife and the Undertow are working titles until they have names.
+The 2024 ruleset is a new campaign, the Sword Mountains expedition: level 3, mostly dungeon crawling. The character in play there is **Nolan Turn**, a Wood Elf Gloom Stalker Ranger with the Criminal background at `/gloom-stalker`, approved by the DM along with his Bracers of Archery. Two concepts for it are kept too, both working titles until they have names: **The Whisper-Knife**, a Wood Elf Soulknife Rogue at `/soulknife`, and **The Undertow**, a Bugbear Warrior of the Elements Monk at `/elemental-monk`, whose species comes from Monsters of the Multiverse and needs the DM’s yes.
 
 Built with Nuxt 3, Vue 3 and Tailwind CSS.
 
@@ -73,7 +73,7 @@ The Storm-Hammer’s pages, the same set as Lucan’s (a concept: nothing played
 
 His questions for the DM show on `/rules` under his name until they are answered.
 
-The three 2024 concepts get the same set at level 3, the campaign’s start (nothing played yet, each one’s uncommon item pitched to the DM; Nolan Turn has a painted portrait, and an emblem stands in for the other two’s). The Whisper-Knife is a rogue and the Undertow a monk, neither with a spellbook, so **Powers** and **Techniques** take the Spells page’s place:
+The three 2024 characters get the same set at level 3, the campaign’s start. Nolan Turn is in play, with his Bracers of Archery approved and a painted portrait; the two concepts aren’t played, their uncommon items are pitched to the DM, and an emblem stands in for each one’s portrait. The Whisper-Knife is a rogue and the Undertow a monk, neither with a spellbook, so **Powers** and **Techniques** take the Spells page’s place:
 
 | Route | What’s there |
 | --- | --- |
@@ -82,7 +82,7 @@ The three 2024 concepts get the same set at level 3, the campaign’s start (not
 | `/soulknife/powers`, `/soulknife/powers/:slug` | Psionic powers, the rogue options they choose to use and the Wood Elf spells, ready now or arriving by level 12. Psychic Blades carries how they fight |
 | `/elemental-monk/techniques`, `/elemental-monk/techniques/:slug` | Martial arts and the Focus techniques, the Warrior of the Elements’ features (Elementalism among them), the Bugbear’s traits and Tavern Brawler, ready now or arriving by level 12. Elemental Attunement carries how they fight |
 | `/gloom-stalker/spells`, `/gloom-stalker/spells/:slug` | Spellbook: Hunter’s Mark and the Gloom Stalker spells, the Wood Elf’s lineage spells, the four prepared, candidates and later spells. Hunter’s Mark carries how they fight |
-| `/soulknife/items`, `/gloom-stalker/items`, `/elemental-monk/items` (and `/:slug`) | The starting kit, mundane gear and a gold ledger (the DM’s 200 gp plus the packages’ coins, what was bought and what is left), and a wishlist of other uncommon items to ask for |
+| `/soulknife/items`, `/gloom-stalker/items`, `/elemental-monk/items` (and `/:slug`) | The starting kit, mundane gear and a gold ledger (the DM’s 200 gp plus the packages’ coins, what was bought and what is left), and a wishlist of other uncommon items: for the concepts, ones to ask for instead; for Nolan Turn, ones to find or buy later |
 | `/soulknife/lore`, `/gloom-stalker/lore`, `/elemental-monk/lore` | A first draft of their story, what’s still to settle, appearance with a portrait or the art brief for one, why they took the commission, and story hooks |
 | `/soulknife/levels`, `/gloom-stalker/levels`, `/elemental-monk/levels` | Levels 1–3 as built, checked against the campaign’s array, and the plan for 4–12 with what’s still to decide |
 

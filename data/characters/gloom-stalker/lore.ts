@@ -59,14 +59,15 @@ export const hooks = [
 
 export const houseRules: HouseRule[] = []
 
-export const rulings: Ruling[] = []
+export const rulings: Ruling[] = [
+  {
+    ruling: 'Bracers of Archery approved',
+    detail: 'The DM approved them as his one starting uncommon item: +2 damage on ranged attacks with a longbow or shortbow, attuned.'
+  }
+]
 
 // Asked of the DM; when one is answered, record it under `rulings` and take it off here
 export const questions: OpenQuestion[] = [
-  {
-    question: 'Bracers of Archery as the starting uncommon item?',
-    detail: 'Not a +1 weapon, and they don’t touch the attack roll, but +2 damage on every arrow is close to one. If that’s against the spirit of the rule, the fallback is the Boots of Elvenkind.'
-  },
   {
     question: 'Umbral Sight and the party’s light',
     detail:

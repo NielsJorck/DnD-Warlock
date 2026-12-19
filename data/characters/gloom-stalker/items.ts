@@ -1,6 +1,6 @@
-// Nolan Turn's equipment. Nothing is played yet: the `owned` items are
-// the starting kit as pitched to the DM (the campaign allows one uncommon item,
-// no +1 weapons or armor), and the sheet's numbers use them. Mundane gear comes
+// Nolan Turn's equipment. The `owned` items are the starting kit the DM
+// approved (the campaign allows one uncommon item, no +1 weapons or armor), and
+// the sheet's numbers use them; the wishlist is for later. Mundane gear comes
 // from the Ranger's and the Criminal's equipment packages plus what the 200 gp
 // bought; `gold` keeps the sums. Rules text is paraphrased from the 2024 books.
 // No paintings yet.
@@ -64,8 +64,6 @@ export const items: Item[] = [
     ],
     forCharacter:
       'Every arrow is 1d8 + 6. With Extra Attack at level 5 that is +4 a round, and it never runs out the way Dreadful Strike and Hunter’s Mark casts do. The proficiency is wasted on a ranger; the damage is the point. The sheet counts them.',
-    caveat:
-      'The campaign allows one uncommon item and rules out +1 weapons and armor. These aren’t a weapon and don’t touch the attack roll, but +2 damage on every arrow is close to what a +1 bow would add, so they need the DM’s clear yes. If not, the Boots of Elvenkind are the fallback.',
     glyph: '➶'
   },
   {
@@ -95,13 +93,13 @@ export const items: Item[] = [
     rarity: 'Uncommon',
     type: 'Wondrous item (boots)',
     slot: 'feet',
-    role: 'The fallback if the DM says no to the bracers',
+    role: 'Silent steps, and Stealth with advantage',
     effect: 'Silent steps on any surface, and advantage on Stealth checks',
     rules: ['While you wear them, your steps make no sound, whatever the surface you are moving across.', 'You have advantage on Dexterity (Stealth) checks.'],
     forCharacter:
-      'Always on, with nothing to switch on and no attunement. Stealth +6 with advantage takes the 2024 Hide action’s DC 15 from a 60% chance to about 84%. Umbral Sight already hides him in the dark from anything using darkvision, and Pass without Trace adds +10 from level 5, so the boots count most at levels 3 and 4, in lit rooms, and against creatures that don’t see by darkvision. No risk with the DM: nothing like a +1 weapon.',
+      'Always on, with nothing to switch on and no attunement. Stealth +6 with advantage takes the 2024 Hide action’s DC 15 from a 60% chance to about 84%. Umbral Sight already hides him in the dark from anything using darkvision, and Pass without Trace adds +10 from level 5, so the boots count most at levels 3 and 4, in lit rooms, and against creatures that don’t see by darkvision.',
     caveat:
-      'Only one uncommon item at the start, so this replaces the bracers rather than joining them. The wording here is the 2024 version as D&D Beyond gives it; the older text limited the advantage to checks that rely on moving silently, so confirm the printed 2024 text with the DM.',
+      'The wording here is the 2024 version as D&D Beyond gives it; the older text limited the advantage to checks that rely on moving silently, so confirm the printed 2024 text with the DM.',
     glyph: '⟫'
   },
   {
@@ -121,7 +119,7 @@ export const items: Item[] = [
     ],
     forCharacter:
       'Umbral Sight covers the dark; the cloak covers everything else, including the creatures that don’t rely on darkvision and the rooms with light. Stealth +6 with advantage like the boots, and watchers roll Perception with disadvantage on top (about −5 to a passive score). The cost is attunement and remembering to have the hood up.',
-    caveat: 'Only one uncommon item at the start, so this replaces the bracers rather than joining them. Check the 2024 wording of the hood’s timing.',
+    caveat: 'Check the 2024 wording of the hood’s timing.',
     glyph: '◭'
   },
   {
@@ -139,7 +137,6 @@ export const items: Item[] = [
       'You can draw any item it holds as you would from a normal quiver or scabbard.'
     ],
     forCharacter: 'Comfort more than power: all sixty arrows in one quiver instead of three, and the longbow stowed when the blades come out. No attunement.',
-    caveat: 'An alternative to the bracers, not an addition: one uncommon item at the start.',
     glyph: '⇶'
   },
   {
@@ -158,7 +155,6 @@ export const items: Item[] = [
       'In conditions of clear visibility, you can make out details of even extremely distant creatures and objects as small as 2 ft across.'
     ],
     forCharacter: 'Perception is already +7 with Expertise; advantage would add 5 to the passive, 22. Spotting the ambush is the other half of springing one. In a dark dungeon the distance part rarely matters.',
-    caveat: 'An alternative to the bracers, not an addition: one uncommon item at the start.',
     glyph: '◉'
   }
 ]
