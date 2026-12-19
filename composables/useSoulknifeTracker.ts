@@ -17,7 +17,6 @@ interface SoulknifeState {
   steadyAim: boolean // advantage on the next attack this turn, speed 0
   vex: number // turns Vex's advantage still lasts: 2 when a blade hits, counted down by Next turn
   hidden: boolean // hidden with the Hide action: Invisible
-  hood: boolean // Cloak of Elvenkind, hood up
   longstrider: boolean // +10 ft for the hour
   telepathy: number // hours of Psychic Whispers rolled, 0 when there is no link
   knackPending: boolean // a Knack die was added to a failed check: spend it only if the check now succeeds
@@ -41,7 +40,6 @@ function fresh(): SoulknifeState {
     steadyAim: false,
     vex: 0,
     hidden: false,
-    hood: false,
     longstrider: false,
     telepathy: 0,
     knackPending: false,
@@ -213,7 +211,8 @@ export function useSoulknifeTracker() {
     s.bonusUsed = true
     if (kind !== 'Hide') return note(`Cunning Action: ${kind}`, kind === 'Dash' ? `${speed.value} ft more this turn` : 'No opportunity attacks this turn')
     const stealth = stats.skills.find(k => k.name === 'Stealth')!.bonus
-    const r = d20(stealth, s.hood ? 'Hide · Stealth · cloak' : 'Hide · Stealth', { advantage: s.hood })
+    // The Cloak of Elvenkind gives advantage whenever it is worn
+    const r = d20(stealth, 'Hide · Stealth · cloak', { advantage: true })
     if (r.total >= 15) {
       s.hidden = true
       note('Hidden', `Invisible until he attacks or makes a noise · ${r.total} to find him`)

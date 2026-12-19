@@ -191,7 +191,7 @@ export const powers: Power[] = [
       }
     ],
     notes:
-      'It shares the bonus action with the second blade and Steady Aim, so each turn is one of the three. Hide pays twice: the next attack is made while Invisible, so it has advantage and Sneak Attack applies, and an Invisible creature has advantage on initiative. Stealth is +8, with advantage when the Cloak of Elvenkind’s hood is up.'
+      'It shares the bonus action with the second blade and Steady Aim, so each turn is one of the three. Hide pays twice: the next attack is made while Invisible, so it has advantage and Sneak Attack applies, and an Invisible creature has advantage on initiative. Stealth is +8, with advantage from the Cloak of Elvenkind.'
   },
   {
     slug: 'steady-aim',

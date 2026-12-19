@@ -89,7 +89,7 @@ const sections = [
             </div>
           </dl>
           <AbilityGrid :stats="stats.abilities" highlight="dex" />
-          <p class="text-[10.5px] text-faint">Big numbers are ability checks; gold saves are proficient. Stealth’s advantage is the Cloak of Elvenkind’s, with the hood up, if the DM says yes.</p>
+          <p class="text-[10.5px] text-faint">Big numbers are ability checks; gold saves are proficient. Stealth’s advantage is the Cloak of Elvenkind’s, if the DM says yes.</p>
         </div>
       </div>
     </section>

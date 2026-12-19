@@ -124,7 +124,6 @@ const toggleMode = (m: 'adv' | 'dis') => (mode.value = mode.value === m ? 'norma
         Hidden · Invisible
         <button type="button" class="ml-0.5 text-faint hover:text-parchment" aria-label="No longer hidden" @click="state.hidden = false">✕</button>
       </span>
-      <span v-if="state.hood" class="chip shrink-0 border-jade/40 text-jade">Hood up · Stealth adv</span>
       <span v-if="state.telepathy" class="chip shrink-0 border-amethyst/50 text-amethyst">
         Telepathy · {{ state.telepathy }} h
         <button type="button" class="ml-0.5 text-faint hover:text-parchment" aria-label="End the telepathic link" @click="state.telepathy = 0">✕</button>

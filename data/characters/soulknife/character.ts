@@ -56,7 +56,7 @@ export const character = {
 
   skills: [
     { name: 'Sleight of Hand', ability: 'dex', source: 'Criminal' },
-    { name: 'Stealth', ability: 'dex', source: 'Criminal', expertise: true, advantage: 'Cloak of Elvenkind, hood up' },
+    { name: 'Stealth', ability: 'dex', source: 'Criminal', expertise: true, advantage: 'Cloak of Elvenkind' },
     { name: 'Perception', ability: 'wis', source: 'Wood Elf (Keen Senses)', expertise: true },
     { name: 'Acrobatics', ability: 'dex', source: 'Rogue' },
     { name: 'Insight', ability: 'wis', source: 'Rogue' },

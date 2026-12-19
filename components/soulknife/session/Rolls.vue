@@ -6,8 +6,8 @@ const { state, d20, rollInitiative, exhaustionPenalty } = useSoulknifeTracker()
 
 const abilities = abilityOrder.map(key => ({ key, name: abilityNames[key], ...stats.abilities[key] }))
 
-// Stealth has advantage only with the cloak's hood up
-const skillAdvantage = (s: (typeof stats.skills)[number]) => !!s.advantage && state.value.hood
+// Stealth has advantage from the Cloak of Elvenkind whenever he wears it
+const skillAdvantage = (s: (typeof stats.skills)[number]) => !!s.advantage
 </script>
 
 <template>

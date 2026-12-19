@@ -57,7 +57,7 @@ export const rulings: Ruling[] = []
 export const questions: OpenQuestion[] = [
   {
     question: 'Cloak of Elvenkind as the starting uncommon item?',
-    detail: 'Advantage on Stealth and disadvantage on Perception checks to spot him, while the hood is up. No bonus to weapons or armor. Alternatives: Boots of Elvenkind or Gloves of Thievery.'
+    detail: 'Advantage on Stealth and disadvantage on Perception checks to spot him, whenever he wears it. No bonus to weapons or armor. Alternatives: Boots of Elvenkind or Gloves of Thievery.'
   },
   {
     question: 'Thieves’ Tools twice: can the Criminal’s become another tool?',

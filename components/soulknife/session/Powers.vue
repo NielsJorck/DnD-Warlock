@@ -67,7 +67,7 @@ const groups = (['bonus', 'action', 'reaction', 'free'] as PowerWhen[])
       <div class="mt-3 flex flex-wrap gap-1.5">
         <button type="button" class="btn" :disabled="state.bonusUsed" @click="cunning('Dash')">Dash</button>
         <button type="button" class="btn" :disabled="state.bonusUsed" @click="cunning('Disengage')">Disengage</button>
-        <button type="button" class="btn border-amethyst/40 text-amethyst hover:border-amethyst" :disabled="state.bonusUsed" title="Rolls Stealth against DC 15; with the hood up, with advantage" @click="cunning('Hide')">Hide <span class="text-faint">DC 15</span></button>
+        <button type="button" class="btn border-amethyst/40 text-amethyst hover:border-amethyst" :disabled="state.bonusUsed" title="Rolls Stealth against DC 15, with the cloak’s advantage" @click="cunning('Hide')">Hide <span class="text-faint">DC 15</span></button>
         <button type="button" class="btn border-jade/40 text-jade hover:border-jade" :disabled="state.bonusUsed || state.steadyAim" title="Only if he hasn’t moved this turn" @click="steadyAim">Steady Aim</button>
       </div>
       <p class="mt-2 text-[12px] text-dim">Hide needs heavy obscurement or three-quarters cover, out of every enemy’s sight. Hidden, he is Invisible: the next attack has advantage.</p>

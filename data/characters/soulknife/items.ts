@@ -67,14 +67,11 @@ export const items: Item[] = [
     slot: 'cloak',
     attunement: 'Required',
     role: 'The one uncommon item, pitched to the DM',
-    effect: 'Hood up: advantage on Stealth checks, and disadvantage on Perception checks to perceive him',
-    rules: [
-      'While he wears it with the hood up, Wisdom (Perception) checks made to perceive him have disadvantage, and he has advantage on Dexterity (Stealth) checks.',
-      'Pulling the hood up or down takes an action.'
-    ],
+    effect: 'Advantage on Stealth checks, and disadvantage on Perception checks to perceive him',
+    rules: ['While he wears it, Wisdom (Perception) checks made to perceive him have disadvantage, and he has advantage on Dexterity (Stealth) checks.'],
     forCharacter:
-      'Stealth +8 with advantage while scouting ahead, and any guard looking for him rolls at disadvantage. It works with Hide in a fight too: the DC 15 Stealth check is almost certain with the hood up, and a hidden rogue attacks Invisible, with advantage and Sneak Attack. The sheet counts it.',
-    caveat: 'Needs the DM’s yes as the starting uncommon item. Whether the 2024 wording still takes an action to pull the hood up or down is worth checking.',
+      'Stealth +8 with advantage while scouting ahead, and any guard looking for him rolls at disadvantage. It works with Hide in a fight too: the DC 15 Stealth check is almost certain, and a hidden rogue attacks Invisible, with advantage and Sneak Attack. The 2024 version has no hood to raise: it works whenever he wears it. The sheet counts it.',
+    caveat: 'Needs the DM’s yes as the starting uncommon item.',
     glyph: '❦'
   },
   {
@@ -110,9 +107,7 @@ export const items: Item[] = [
     effect: 'Silent steps on any surface, and advantage on Stealth checks',
     rules: ['While he wears them, his steps make no sound, whatever the surface he is moving across.', 'He has advantage on Dexterity (Stealth) checks.'],
     forCharacter:
-      'The same advantage on Stealth as the cloak gives (+8 with advantage), with no attunement and no hood to keep up. What the boots lack is the cloak’s other half: Perception checks to spot him don’t get disadvantage, so a watcher’s passive Perception stays as it is.',
-    caveat:
-      'The wording here is the 2024 version as D&D Beyond gives it. The older text limited the advantage to checks that rely on moving silently, so confirm the printed 2024 text with the DM.',
+      'The same advantage on Stealth as the cloak gives (+8 with advantage), with no attunement. What the boots lack is the cloak’s other half: Perception checks to spot him don’t get disadvantage, so a watcher’s passive Perception stays as it is.',
     glyph: '⟫'
   },
   {

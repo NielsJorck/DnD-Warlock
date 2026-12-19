@@ -52,11 +52,6 @@ const triggers = computed<Trigger[]>(() => [
     }
   }
 ])
-
-function toggleHood() {
-  state.value.hood = !state.value.hood
-  note(state.value.hood ? 'Hood up' : 'Hood down', state.value.hood ? 'Advantage on Stealth; Perception to spot him at disadvantage' : 'The cloak’s effect is off')
-}
 </script>
 
 <template>
@@ -95,11 +90,11 @@ function toggleHood() {
         <div class="min-w-0 leading-snug">
           <div class="truncate text-[13px]">
             <NuxtLink to="/soulknife/items/cloak-of-elvenkind" class="font-medium text-parchment hover:text-gold-light">Cloak of Elvenkind</NuxtLink>
-            <span class="ml-1.5 text-[10px] uppercase tracking-wider text-faint">Action</span>
+            <span class="ml-1.5 text-[10px] uppercase tracking-wider text-faint">Always</span>
           </div>
-          <div class="truncate text-[11px] text-faint">{{ state.hood ? 'Hood up: Stealth with advantage' : 'Hood down' }} · pending the DM’s yes</div>
+          <div class="truncate text-[11px] text-faint">Stealth with advantage, Perception to spot him at disadvantage · pending the DM’s yes</div>
         </div>
-        <button type="button" class="btn min-w-[4.5rem] px-2 py-1 text-[11.5px]" :class="state.hood ? 'border-jade/60 bg-jade/10 text-jade' : ''" @click="toggleHood">{{ state.hood ? 'Hood up' : 'Hood down' }}</button>
+        <span class="chip py-0 text-[10px] text-jade">Attuned</span>
       </li>
     </ul>
     <p class="mt-2 text-[11px] text-faint">
