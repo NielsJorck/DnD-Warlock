@@ -1,4 +1,4 @@
-// How the Lightless Hunter fights: the plan in four steps and what each part of
+// How Nolan Turn fights: the plan in four steps and what each part of
 // his turn is spent on. Shown on the Hunter's Mark spell page.
 
 export const tactics = [

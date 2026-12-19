@@ -1,4 +1,4 @@
-// The Lightless Hunter's session tracker: hit points, spell slots, Hunter's Mark,
+// Nolan Turn's session tracker: hit points, spell slots, Hunter's Mark,
 // Dreadful Strike, arrows and potions, and what is going on in a fight (the
 // first turn, standing in darkness). Saved in this browser under its own key.
 // 2024 rules: a long rest restores every Hit Point Die, exhaustion is −2 per

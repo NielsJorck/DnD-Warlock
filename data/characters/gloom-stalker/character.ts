@@ -1,4 +1,4 @@
-// The Lightless Hunter: a Gloom Stalker concept for the Sword Mountains campaign,
+// Nolan Turn: a Gloom Stalker concept for the Sword Mountains campaign,
 // built at level 3 on the 2024 rules (the campaign's start). Nothing here is
 // played yet, and the one uncommon item is pitched to the DM (items.ts). The
 // numbers the pages show are worked out from these values in `stats` at the
@@ -11,7 +11,7 @@ import type { AbilityKey, Feature } from '../shared'
 const ruleset: RulesetId = '2024'
 
 export const character = {
-  name: 'The Lightless Hunter', // working title until he has a name
+  name: 'Nolan Turn',
   epithet: 'Who Waits Where the Torchlight Ends',
   level: 3,
   species: 'Wood Elf',

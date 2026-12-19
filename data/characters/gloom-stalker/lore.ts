@@ -1,4 +1,4 @@
-// The Lightless Hunter's story, a first draft: a wood elf smuggler of the
+// Nolan Turn's story, a first draft: a wood elf smuggler of the
 // tunnels under the Sword Mountains who came back alone from the dark. What's
 // still to settle is listed in `open`. Questions for the DM, house rules and
 // rulings are at the bottom and show on /rules. The portrait was made from
@@ -13,7 +13,6 @@ export const story = {
     'The people who paid for that cargo still want to know where it went, and the watch in two towns knows the face. The patron’s expedition pays well, asks nothing about the past, and goes where neither will follow. A smuggler who brings a party back from a long-lost site has a new name to trade on. One who doesn’t has already been through that once.'
   ],
   open: [
-    'His name.',
     'Who the lost crew were, what they were carrying, and whether the patron’s long-lost site has anything to do with the tunnel that collapsed.',
     'Where he learned the ranger’s craft and its spells: an old poacher, the wood elves he left behind, or the dark itself.',
     'What hunted the crew in the tunnels, and whether it is still down there.',
@@ -28,8 +27,8 @@ export const appearance = {
     'On his forearms are the Bracers of Archery, dark leather over blackened bronze worked with crescent moons. Five knotted cords are tied around his left wrist, one for each of the crew who didn’t come out. He keeps to the edge of every lit room without seeming to think about it, and candles near him have a habit of going out.'
   ],
   portrait: {
-    src: '/images/the-lightless-hunter.webp', // original in art/the-lightless-hunter.original.webp
-    alt: 'The Lightless Hunter, a gaunt wood elf in a ragged dark hood before a carved dwarven archway: ashen skin, white hair at the temple, a band of soot across pale grey eyes, a scarf around his neck, crescent-moon bracers, knotted cords on one wrist, a bow and quiver on his back and a hand on the hilt at his hip'
+    src: '/images/nolan-turn.webp', // original in art/nolan-turn.original.webp
+    alt: 'Nolan Turn, a gaunt wood elf in a ragged dark hood before a carved dwarven archway: ashen skin, white hair at the temple, a band of soot across pale grey eyes, a scarf around his neck, crescent-moon bracers, knotted cords on one wrist, a bow and quiver on his back and a hand on the hilt at his hip'
   },
   // The prompt the portrait was made from (the candle didn't make it into the painting).
   // Negative prompt: bow in hand, bowstring, strung bow, bow passing through body, two

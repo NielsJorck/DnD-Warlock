@@ -60,7 +60,7 @@ const sections = [
             </h1>
             <p class="mt-2 font-serif text-lg italic text-dim sm:text-xl">{{ character.epithet }}</p>
             <div class="mt-3 flex flex-wrap gap-1.5 [&>.chip]:whitespace-normal">
-              <span class="chip border-sapphire/50 text-sapphire">Concept · name to come</span>
+              <span class="chip border-sapphire/50 text-sapphire">Concept</span>
               <span class="chip">{{ character.background }} · {{ character.backgroundDetail }}</span>
               <NuxtLink :to="rulesPath(character.ruleset)" class="chip transition hover:border-gold/50 hover:text-gold-light">{{ rulesets[character.ruleset].name }} rules</NuxtLink>
             </div>

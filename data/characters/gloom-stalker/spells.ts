@@ -1,4 +1,4 @@
-// The Lightless Hunter's spells. Rules text is paraphrased from the 2024 Player's
+// Nolan Turn's spells. Rules text is paraphrased from the 2024 Player's
 // Handbook. A ranger prepares a set number of spells from the ranger list and can
 // swap one after each long rest; the `prepared` ones here are the starting four.
 // The Wood Elf's lineage spells (`known`) come on top and are cast with Wisdom.

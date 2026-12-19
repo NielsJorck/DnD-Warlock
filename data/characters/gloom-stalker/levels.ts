@@ -1,4 +1,4 @@
-// The Lightless Hunter's build, level by level. The campaign starts at level 3,
+// Nolan Turn's build, level by level. The campaign starts at level 3,
 // so levels 1–3 were made at once and each choice sits at the first level the
 // rules allow. Levels 4–12 are the plan (the campaign could reach 12 over the
 // years): when a level is gained in play, change it from `upcoming` to `played`,

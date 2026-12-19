@@ -1,4 +1,4 @@
-// The Lightless Hunter's equipment. Nothing is played yet: the `owned` items are
+// Nolan Turn's equipment. Nothing is played yet: the `owned` items are
 // the starting kit as pitched to the DM (the campaign allows one uncommon item,
 // no +1 weapons or armor), and the sheet's numbers use them. Mundane gear comes
 // from the Ranger's and the Criminal's equipment packages plus what the 200 gp
