@@ -9,7 +9,7 @@ if (!item) throw createError({ statusCode: 404, statusMessage: 'Item not found',
 
 useHead({ title: `${item.name} — ${character.name}’s Items` })
 
-const groupLabel = { owned: 'Starting kit', wishlist: 'Wishlist', vessel: '' }
+const groupLabel = { owned: 'Starting kit', wishlist: 'Suggestion', vessel: '' }
 const rarity = item.rarity ? rarityTone[item.rarity] : null
 const requestedVariant = variantOf(item)
 const siblings = items.filter(i => i.slug !== item.slug)

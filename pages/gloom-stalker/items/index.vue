@@ -18,7 +18,7 @@ const jump = [
   { id: 'kit', label: 'Starting kit', count: items.filter(i => i.group === 'owned').length },
   { id: 'gold', label: 'Gold', count: gold.purchases.length },
   { id: 'gear', label: 'Mundane gear', count: mundaneGear.length },
-  { id: 'wishlist', label: 'Wishlist', count: items.filter(i => i.group === 'wishlist').length }
+  { id: 'wishlist', label: 'Suggestions', count: items.filter(i => i.group === 'wishlist').length }
 ].filter(j => j.count)
 </script>
 
@@ -113,8 +113,8 @@ const jump = [
     </section>
 
     <section v-if="wishlist.length" class="mt-12">
-      <SectionHeading id="wishlist" title="Wishlist" />
-      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Uncommon items worth finding or buying later, next to the bracers. None of these are on the sheet.</p>
+      <SectionHeading id="wishlist" title="Suggested Items" />
+      <p class="-mt-2 mb-5 max-w-3xl text-[13px] text-dim">Magic items that would suit him, to find, buy or be given as the campaign goes on: stealth for the dim light Umbral Sight doesn’t cover, and harder-hitting bows and arrows. Grouped by where they’re worn; none of these are on the sheet.</p>
       <div class="panel overflow-hidden">
         <ItemTableHead />
         <div v-for="(g, gn) in wishlist" :key="g.slot" :class="gn ? 'border-t border-obsidian-600/70' : ''">
